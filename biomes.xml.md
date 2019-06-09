@@ -26,3 +26,5 @@ Example :
 6. Click button
 7. Wait and click back
 8. Start
+
+You don't need to restart the game to apply file modifications.
