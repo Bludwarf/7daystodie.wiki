@@ -39,3 +39,29 @@ It seems to be : 50 % chance to get a bird nest, then 50 % again, then nothing o
 8. Start
 
 You don't need to restart the game to apply file modifications.
+
+## Test 1
+
+```
+	<biome name="snow" biomemapcolor="#FFFFFF">
+		<subbiome prob="0.5"> <!-- Ore Sub Biome: potassiumNitrate -->
+			<layers>
+				<layer depth="3" blockname="terrSnow"/>
+				<resource blockname="terrOreGravelPlusPotassium" prob="0.071" rwgGenerationType="all"/>
+				<layer depth="2" blockname="terrDirt">
+					<resource blockname="terrOreGravelPlusPotassium" prob="0.321" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="1" blockname="terrStone">
+					<resource blockname="terrOreGravelPlusPotassium" prob="0.4130" rwgGenerationType="all"/>
+				</layer>
+				<layer depth="*" blockname="terrStone">
+					<resource blockname="terrOrePotassiumNitrate" prob="0.3100" rwgGenerationType="all"/> <resource blockname="terrOreGravelPlusPotassium" prob="0.4130" rwgGenerationType="all"/> </layer> <layer depth="1" blockname="terrStone"/>
+				<layer depth="3" blockname="terrBedrock"/>
+			</layers>
+			<decorations>
+				<decoration type="block" blockname="treeStump" prob ="1" rotatemax="7"/>
+			</decorations>
+		</subbiome>
+```
+
+Printscreen 09/06/2019 16:35
