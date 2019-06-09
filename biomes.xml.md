@@ -15,3 +15,14 @@ Example :
 # subbiome
 
 - **prob** : ?
+
+# Testing biomes.xml in game
+
+1. Start 7d2d
+2. Create new game
+3. World : New random world
+4. Advanced Generation
+5. Select minimum size
+6. Click button
+7. Wait and click back
+8. Start
