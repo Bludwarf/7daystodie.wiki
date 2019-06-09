@@ -12,6 +12,17 @@ Example :
 
 0.07 % to get a bird nest on each block on the surface.
 
+Example : 
+
+```
+<decorations>
+    <decoration type="block" blockname="cntBirdnest" prob ="0.5"/>
+    <decoration type="block" blockname="cntBirdnest" prob ="0.5"/>
+</decorations>
+```
+
+It seems to be : 50 % chance to get a bird nest, then 50 % again, then nothing otherwise.
+
 # subbiome
 
 - **prob** : ?
